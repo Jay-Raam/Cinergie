@@ -4,7 +4,7 @@ A clean and modular **GraphQL + Node.js + MongoDB** API built using the **MVC pa
 This project provides movie data queries with a live server status page.
 
 ---
-
+```bash
 ## 📁 Project Structure
 
 Cinergie/
@@ -22,6 +22,8 @@ Cinergie/
 │ ├── index.html
 │ └── style.css
 └── package.json
+
+```
 
 ---
 
