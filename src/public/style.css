@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d0d0f;
+    color: #e4ded7;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background: #111113;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 2rem 3rem;
+    box-shadow: 0 0 30px rgba(0, 255, 179, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    color: #00ffb3;
+    font-size: 2rem;
+}
+
+.tagline {
+    font-size: 0.95rem;
+    color: #aaa;
+    margin-top: 0.3rem;
+}
+
+.status {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    background: #151518;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #1e1e22;
+}
+
+.pulse {
+    width: 14px;
+    height: 14px;
+    margin: 0 auto 10px;
+    background: #00ffb3;
+    border-radius: 50%;
+    animation: pulse 1.4s infinite ease-in-out;
+}
+
+.status-text {
+    color: #00ffb3;
+    font-weight: 600;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+.tasks h2 {
+    color: #00ffb3;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.task {
+    background: #1a1a1d;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1.2rem;
+    transition: all 0.2s ease;
+}
+
+.task:hover {
+    border-color: #00ffb3;
+    box-shadow: 0 0 10px rgba(0, 255, 179, 0.2);
+}
+
+.task h3 {
+    margin-bottom: 0.5rem;
+    color: #e4ded7;
+    font-size: 1rem;
+}
+
+code {
+    background: #0f0f12;
+    color: #00ffb3;
+    font-family: monospace;
+    font-size: 0.9rem;
+    padding: 0.8rem;
+    display: block;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+footer span {
+    color: #00ffb3;
+}
